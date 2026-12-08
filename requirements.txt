@@ -1,0 +1,8 @@
+python-dotenv
+langchain-community
+beautifulsoup4
+langchain-text-splitters
+langchain-qdrant
+qdrant-client
+langchain-groq
+streamlit
